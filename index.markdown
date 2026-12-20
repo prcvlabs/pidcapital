@@ -8,6 +8,9 @@ title: Portfolio
 
 I write angel checks from my personal funds as well as through a scout program. For more about me visit my [personal website](https://retttx.com).
 
+- [State Machines](https://usestatemachines.com)
+- [Cycle](https://cycle-ai.com)
+- [AgentMail](https://www.agentmail.to)
 - [Auki](https://www.auki.com)
 - [Periodic Labs](https://periodic.com)
 - [AgentPhone](https://agentphone.ai)
